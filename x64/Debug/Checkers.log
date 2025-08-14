@@ -1,0 +1,119 @@
+﻿  Checkers.cpp
+D:\codes\Checkers\GUI_classes.h(17,23): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\codes\Checkers\GUI_classes.h(17,20): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\codes\Checkers\GUI_classes.h(18,28): warning C4244: аргумент: преобразование "int" в "T", возможна потеря данных
+          with
+          [
+              T=float
+          ]
+D:\codes\Checkers\GUI_classes.h(18,25): warning C4244: аргумент: преобразование "int" в "T", возможна потеря данных
+          with
+          [
+              T=float
+          ]
+D:\codes\Checkers\GUI_classes.h(46,29): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\codes\Checkers\GUI_classes.h(46,26): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\codes\Checkers\GUI_classes.h(58,30): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\codes\Checkers\GUI_classes.h(58,27): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\codes\Checkers\GUI_classes.h(59,35): warning C4244: аргумент: преобразование "int" в "T", возможна потеря данных
+          with
+          [
+              T=float
+          ]
+D:\codes\Checkers\GUI_classes.h(59,32): warning C4244: аргумент: преобразование "int" в "T", возможна потеря данных
+          with
+          [
+              T=float
+          ]
+D:\codes\Checkers\GUI_classes.h(87,97): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\codes\Checkers\GUI_classes.h(87,71): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\codes\Checkers\GUI_classes.h(114,2): warning C4984: "if constexpr" — расширение языка C++17
+D:\codes\Checkers\GUI_classes.h(117,2): warning C4984: "if constexpr" — расширение языка C++17
+D:\codes\Checkers\GUI_classes.h(141,18): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\codes\Checkers\GUI_classes.h(141,15): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\codes\Checkers\GUI_classes.h(147,23): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\codes\Checkers\GUI_classes.h(147,20): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\codes\Checkers\GUI_classes.h(148,28): warning C4244: аргумент: преобразование "int" в "T", возможна потеря данных
+          with
+          [
+              T=float
+          ]
+D:\codes\Checkers\GUI_classes.h(148,25): warning C4244: аргумент: преобразование "int" в "T", возможна потеря данных
+          with
+          [
+              T=float
+          ]
+D:\codes\Checkers\GUI_classes.h(175,90): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\codes\Checkers\GUI_classes.h(175,64): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\codes\Checkers\Checkers.cpp(233,68): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\codes\Checkers\Checkers.cpp(233,47): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\codes\Checkers\Checkers.cpp(297,72): warning C4244: =: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=float
+          ]
+          and
+          [
+              T=int
+          ]
+D:\codes\Checkers\Checkers.cpp(298,72): warning C4244: =: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=float
+          ]
+          and
+          [
+              T=int
+          ]
+D:\codes\Checkers\Checkers.cpp(315,78): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\codes\Checkers\Checkers.cpp(315,48): warning C4244: аргумент: преобразование "T" в "T", возможна потеря данных
+          with
+          [
+              T=int
+          ]
+          and
+          [
+              T=float
+          ]
+D:\codes\Checkers\Checkers.cpp(488,26): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+  Checkers.vcxproj -> D:\codes\Checkers\x64\Debug\Checkers.exe
